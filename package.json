@@ -1,10 +1,24 @@
 {
-  "name": "NPM_Package",
+  "name": "defender-game",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
+  "description": "Browser based game",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/ZiganshinRS/NPM_Package#readme",
+  "bugs": {
+    "url": "https://github.com/ZiganshinRS/NPM_Package/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ZiganshinRS/NPM_Package.git"
+  },
+  "license": "ISC",
+  "author": "Rinat",
+  "type": "commonjs",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "private": true
+  }
 }
